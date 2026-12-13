@@ -1,0 +1,7 @@
+Human evaluation methodology and evaluator provenance
+
+The researcher personally reviewed and rated the responses across the four experimental configurations using the five-point rubric for groundedness, relevance, completeness, safety, and overall quality. AI-assisted scoring was used as a reference during review; the evaluator checked the responses and adjusted scores where considered necessary. The resulting ratings are reported as human-reviewed ratings by a single evaluator.
+
+Base LLM and Fine-Tuned Only ratings were updated from the submitted blinded workbook (36 answers per configuration). Response A maps to Base LLM and Response B maps to Fine-Tuned Only. Base LLM + RAG and Hybrid Fine-Tuned + RAG ratings from the prior project package were retained as user-reviewed pilot ratings.
+
+The evaluation is single-evaluator; inter-rater reliability is not available and should not be claimed. AI assistance as a scoring reference is disclosed for methodological transparency. All mean scores are descriptive averages of the recorded item-level ratings.

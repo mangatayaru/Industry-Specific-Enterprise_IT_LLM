@@ -1,0 +1,48 @@
+study_title: Comparative evaluation of adaptation and retrieval strategies for enterprise IT support conversational AI
+
+research_questions:
+  RQ1: How does retrieval affect evidence-grounded response quality?
+  RQ2: Does supervised fine-tuning change relevance, completeness, and safety ratings?
+  RQ3: What quality-latency trade-off is observed when combining fine-tuning and retrieval?
+  RQ4: How robust is retrieval to paraphrased and contextual IT-support queries?
+
+hypotheses_to_test_not_assume:
+  H1: RAG configurations will have stronger evidence grounding than non-RAG configurations.
+  H2: Fine-tuning may improve domain response behavior, relevance, completeness, and safety.
+  H3: Hybrid fine-tuning plus RAG may increase latency compared with Base + RAG.
+  H4: Retrieval Hit@K is not equivalent to answer correctness.
+
+configurations:
+  - Base_LLM: Base model; no retrieval; no fine-tuning
+  - Fine_Tuned_Only: base model plus trained LoRA adapter; no retrieval
+  - Base_LLM_RAG: base model with knowledge retrieval
+  - Hybrid_FineTuned_RAG: LoRA-adapted model with knowledge retrieval
+
+primary_metrics:
+  retrieval: [Hit@1, Hit@3, MRR]
+  response: [groundedness, relevance, completeness, safety, overall]
+  efficiency: [retrieval_latency_seconds, generation_latency_seconds]
+
+evaluation_dataset:
+  draft_question_count: 36
+  knowledge_source_count: 12
+  origin: synthetic researcher-authored paraphrases
+  status: draft; manually review labels and wording before final experiments
+
+controls_to_record:
+  - model and revision
+  - adapter revision or hash
+  - prompt version
+  - dataset version and split
+  - embedding model and index version
+  - top_k and retrieval threshold
+  - decoding parameters
+  - GPU/runtime and package versions
+  - run date and random seed if applicable
+
+research_integrity:
+  - Do not fill result fields with estimates or simulated values.
+  - Do not label synthetic draft queries as real user logs.
+  - Treat earlier 9-question metrics as pilot results.
+  - Human scores in the original package are aggregate, single-evaluator, AI-assisted preliminary scores.
+  - Report missing experiments as not run.

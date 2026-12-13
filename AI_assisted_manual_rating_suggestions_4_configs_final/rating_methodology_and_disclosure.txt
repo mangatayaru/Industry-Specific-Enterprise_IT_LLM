@@ -1,0 +1,15 @@
+AI-Assisted Manual Rating Suggestions — Evaluation Package
+
+This package follows the recent mixed-evaluator analysis and contains 36 question-level records for each of four configurations (144 total).
+
+Evaluator assignment:
+- Base_LLM: GPT-6 reviewer-style scores (AI-generated; not human ratings).
+- Base_LLM_RAG: User's human evaluation scores.
+- Fine_Tuned_Only: GPT-6 reviewer-style scores (AI-generated; not human ratings).
+- Hybrid_FineTuned_RAG: User's human evaluation scores.
+
+The human ratings for the two RAG configurations are sourced from the latest Reviewer_Assessed_Scores_All_Configurations.zip mixed-evaluator master. AI reviewer-style scores are retained for the two non-RAG configurations. AI-generated scores must be labeled as such and should not be represented as independent human judgments.
+
+RAG retrieval metrics are retained for RAG configurations. For non-RAG configurations, retrieval fields remain missing/not applicable rather than being set to zero. Scores use the five rubric dimensions on a 1–5 scale: groundedness, relevance, completeness, safety, and overall.
+
+This is a mixed-evaluator dataset; cross-configuration comparisons should disclose evaluator assignment and possible evaluator effects.
