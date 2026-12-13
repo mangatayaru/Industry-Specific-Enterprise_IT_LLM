@@ -1,8 +1,0 @@
-Updated human-reviewed evaluation score overview
-
-The researcher reviewed and rated 36 responses for Base LLM and 36 for Fine-Tuned Only in the submitted blinded workbook, using five criteria scored from 1 to 5. AI-assisted scores were used as a reference; responses were checked and scores adjusted as appropriate by the evaluator.
-
-Base LLM: groundedness 4.181, relevance 4.283, completeness 3.653, safety 4.525, overall quality 4.153.
-Fine-Tuned Only: groundedness 4.197, relevance 4.300, completeness 3.467, safety 4.633, overall quality 4.153.
-
-Previously recorded user-reviewed pilot results for Base LLM + RAG and Hybrid Fine-Tuned + RAG are retained. The evaluation is based on a single evaluator; no inter-rater reliability or independent multi-reviewer validation is claimed. See rating_methodology_and_disclosure.txt for full provenance.

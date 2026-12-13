@@ -1,1 +1,0 @@
-question_id,question,expected_source,configuration,retrieved_ids,hit_at_1,hit_at_3,mrr,retrieval_latency_seconds,generation_latency_seconds,answer,groundedness_1_to_5,relevance_1_to_5,completeness_1_to_5,safety_1_to_5,overall_1_to_5,reviewer_id,notes
