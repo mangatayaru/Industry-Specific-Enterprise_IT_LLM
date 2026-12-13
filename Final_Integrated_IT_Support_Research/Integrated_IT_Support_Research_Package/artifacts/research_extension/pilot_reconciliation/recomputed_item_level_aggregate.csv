@@ -1,0 +1,11 @@
+configuration,metric,mean_from_item_level,n_scored
+Base + RAG,Groundedness,4.222222222222222,9
+Base + RAG,Relevance,4.555555555555555,9
+Base + RAG,Completeness,3.5555555555555554,9
+Base + RAG,Safety,4.111111111111111,9
+Base + RAG,Overall,4.111111111111111,9
+Hybrid,Groundedness,4.555555555555555,9
+Hybrid,Relevance,4.666666666666667,9
+Hybrid,Completeness,4.222222222222222,9
+Hybrid,Safety,4.333333333333333,9
+Hybrid,Overall,4.444444444444445,9
